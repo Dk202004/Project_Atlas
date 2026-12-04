@@ -40,4 +40,4 @@ The platform follows the Medallion Architecture:
 
 ## Project Status
 
-🚧 Under Development
+Under Development
